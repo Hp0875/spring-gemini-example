@@ -1,3 +1,15 @@
+# Lions Den AI — Detroit football fan clubhouse
+
+This project extends the instructor’s Spring Gemini example with login/registration, BCrypt password hashes, authenticated private profile editing, AI game-day planning using Vertex AI, and Datastore history scoped to each fan. The site opens at `/` or `/gameday.html`. The original travel planner is preserved at `/travel.html`; its old shared user listing is disabled to avoid exposing profiles. Independent classroom project; not affiliated with the Detroit Lions or NFL.
+
+- Start with [deployment instructions](lionsden-docs/DEPLOY.md).
+- [Video script](lionsden-docs/VIDEO.md) and [test checklist](lionsden-docs/TEST.md).
+- Java 21 and the original starter Maven dependency versions are retained. Local Maven download was unavailable during packaging; full build and GCP tests must be completed on Cloud Shell.
+
+---
+
+## Original starter documentation
+
 # Spring Boot Gemini Demo
 
 This is a full-stack demo project built with **Spring Boot**, **Spring AI** (Google Vertex AI Gemini), and **Spring Data Cloud Datastore**, deployed as a serverless container on **Google Cloud Run**.

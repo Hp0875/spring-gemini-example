@@ -800,6 +800,9 @@ SPRING_CLOUD_GCP_DATASTORE_PROJECT_ID: "$PROJECT_ID"
 SPRING_AI_GOOGLE_GENAI_PROJECT_ID: "$PROJECT_ID"
 SPRING_AI_GOOGLE_GENAI_LOCATION: "global"
 SPRING_AI_GOOGLE_GENAI_MODEL: "gemini-3.8-flash"
+LIONS_VERTEX_MODEL: "gemini-3.5-flash"
+LIONS_VERTEX_LOCATION: "global"
+SESSION_COOKIE_SECURE: "true"
 GOOGLE_CLOUD_ENABLE_CLIENT_SIDE_METRICS: "false"
 OTEL_SDK_DISABLED: "true"
 OTEL_METRICS_EXPORTER: "none"
@@ -868,7 +871,7 @@ if [ "$NEED_RUN_DEPLOY" = true ]; then
         --memory=1Gi \
         --cpu=1 \
         --min-instances=0 \
-        --max-instances=5 \
+        --max-instances=1 \
         --timeout=300"
     run_step "Deploy Service to Cloud Run" "$DEPLOY_CMD"
     LAST_ENV_HASH="$CURRENT_ENV_HASH"
